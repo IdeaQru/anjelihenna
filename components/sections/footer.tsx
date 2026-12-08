@@ -1,6 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
+import { services } from "@/lib/services";
 import { letter3d, stagger } from "@/lib/motion";
 import { site } from "@/lib/config";
 import Mandala from "@/components/three-d/mandala";
@@ -46,6 +48,13 @@ export default function Footer() {
         transition={{ duration: 0.6, delay: 0.5 }}
         className="relative"
       >
+        <nav aria-label="Layanan" className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-1">
+          {services.map((s) => (
+            <Link key={s.slug} href={`/layanan/${s.slug}`} className="flex min-h-11 cursor-pointer items-center text-sm text-cream/90 underline-offset-4 hover:underline">
+              {s.name} Madiun
+            </Link>
+          ))}
+        </nav>
         <p className="mt-4 text-sm text-cream/80">{site.tagline} · Henna art sejak {site.since}</p>
         <p className="mx-auto mt-2 max-w-md text-sm text-cream/80">{site.address}</p>
         <p className="mt-2 text-sm text-cream/80">{site.hours}</p>

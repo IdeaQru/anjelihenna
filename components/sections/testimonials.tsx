@@ -86,7 +86,7 @@ export default function Testimonials() {
               <div className="relative h-36 w-full shrink-0 overflow-hidden rounded-2xl">
                 <Image src={r.photo.src} alt={r.photo.alt} fill sizes="352px" className="object-cover" />
               </div>
-              <span className="mt-4 flex text-gold" aria-label="5 dari 5 bintang">
+              <span role="img" className="mt-4 flex text-gold" aria-label="5 dari 5 bintang">
                 {Array.from({ length: 5 }).map((_, k) => (
                   <Star key={k} size={16} fill="currentColor" aria-hidden />
                 ))}

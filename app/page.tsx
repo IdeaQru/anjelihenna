@@ -6,6 +6,7 @@ import Gallery from "@/components/sections/gallery";
 import Pricing from "@/components/sections/pricing";
 import Process from "@/components/sections/process";
 import Testimonials from "@/components/sections/testimonials";
+import About from "@/components/sections/about";
 import Faq from "@/components/sections/faq";
 import Contact from "@/components/sections/contact";
 import Footer from "@/components/sections/footer";
@@ -22,6 +23,7 @@ export default function Home() {
         <Pricing />
         <Process />
         <Testimonials />
+        <About />
         <Faq />
         <Contact />
       </main>

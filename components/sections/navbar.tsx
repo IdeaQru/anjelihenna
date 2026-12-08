@@ -1,16 +1,17 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
 import { site, waLink } from "@/lib/config";
 
 const links = [
-  ["Layanan", "#layanan"],
-  ["Galeri", "#galeri"],
-  ["Harga", "#harga"],
-  ["Testimoni", "#testimoni"],
-  ["FAQ", "#faq"],
+  ["Layanan", "/#layanan"],
+  ["Galeri", "/#galeri"],
+  ["Harga", "/#harga"],
+  ["Testimoni", "/#testimoni"],
+  ["FAQ", "/#faq"],
 ];
 
 export default function Navbar() {
@@ -37,9 +38,9 @@ export default function Navbar() {
             : "border-white/60 bg-cream/70"
         }`}
       >
-        <a href="#" className="cursor-pointer font-serif text-2xl font-semibold tracking-wide text-henna">
+        <Link href="/" aria-label="Anjeli Henna — beranda" className="cursor-pointer font-serif text-2xl font-semibold tracking-wide text-henna">
           {site.name}
-        </a>
+        </Link>
         <ul className="hidden items-center gap-8 md:flex">
           {links.map(([label, href]) => (
             <li key={href}>

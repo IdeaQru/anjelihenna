@@ -57,13 +57,13 @@ export default function Hero() {
       <motion.div style={{ y: textY, opacity: textOpacity }} className="relative z-10">
         <motion.div variants={stagger(0.14)} initial="hidden" animate="show" className="mx-auto flex max-w-3xl flex-col items-center text-center">
           <motion.span variants={fadeUp} className="mb-5 rounded-full border border-gold/50 bg-white/70 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.2em] text-gold">
-            Henna & Nail Art Studio
+            Henna & Nail Art Madiun
           </motion.span>
           <motion.h1 variants={fadeUp} className="font-serif text-5xl font-semibold leading-[1.05] text-henna sm:text-6xl md:text-7xl">
             Seni di ujung jari, <em className="font-medium text-terracotta">cerita di setiap motif</em>
           </motion.h1>
           <motion.p variants={fadeUp} className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-            Henna pengantin, henna pesta, dan nail art yang dirancang khusus untuk hari spesial Anda — rapi, tahan lama, dan penuh makna.
+            Jasa henna pengantin, henna pesta, nail art, dan nail extension di Madiun — dirancang khusus untuk hari spesial Anda, rapi dan penuh makna.
           </motion.p>
           <motion.div variants={fadeUp} className="mt-9 flex flex-col gap-3 sm:flex-row">
             <motion.a

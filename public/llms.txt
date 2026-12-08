@@ -1,0 +1,15 @@
+# Anjeli Henna
+
+> Jasa henna pengantin, henna pesta, nail art, dan nail extension di Madiun, Jawa Timur. Henna art sejak 2017.
+
+- Alamat: Dusun II RT 09 RW 03 No. 23, Dusun I, Ngetrep, Kec. Jiwan, Kabupaten Madiun, Jawa Timur 63161
+- WhatsApp: +62 858-0293-0268
+- Instagram: https://www.instagram.com/anjelihennamadiun__/
+- Harga henna pesta/harian dan nail art: mulai sekitar Rp 300.000
+- Booking: lewat WhatsApp atau DM Instagram
+
+## Layanan
+- [Henna Pengantin Madiun](https://anjelihenna.vercel.app/layanan/henna-pengantin-madiun)
+- [Henna Pesta & Harian Madiun](https://anjelihenna.vercel.app/layanan/henna-pesta-madiun)
+- [Nail Art Madiun](https://anjelihenna.vercel.app/layanan/nail-art-madiun)
+- [Nail Extension Madiun](https://anjelihenna.vercel.app/layanan/nail-extension-madiun)

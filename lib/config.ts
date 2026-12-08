@@ -12,6 +12,10 @@ export const site = {
   hours: "Setiap hari, 09.00 – 20.00",
 };
 
+// Alamat situs. Setelah memakai domain sendiri, isi env NEXT_PUBLIC_SITE_URL di Vercel
+// (mis. https://anjelihenna.com) — canonical, sitemap, dan data terstruktur ikut berubah otomatis.
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://anjelihenna.vercel.app").replace(/\/$/, "");
+
 export const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.address)}`;
 
 export const waLink = (text = "Halo Anjeli Henna, saya ingin booking.") =>
